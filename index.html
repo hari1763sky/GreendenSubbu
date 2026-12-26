@@ -1,0 +1,596 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GREENDEN Website</title>
+
+    <link href="./src/output.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="bg-cream text-forest">
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="bg-forest text-white">
+        <nav class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex flex-wrap justify-between items-center gap-4">
+
+            <a href="index.html" class="text-3xl font-display font-bold tracking-widest">
+                GREEN<span class="text-lime">DEN.</span>
+            </a>
+
+            <div class="flex flex-wrap items-center gap-5 md:gap-10 text-sm font-medium">
+
+                <a href="index.html" class="text-lime nav-link">Home</a>
+
+                <a href="products.html" class="nav-link">Products</a>
+
+                <a href="contact.html" class="nav-link">Contact</a>
+
+            </div>
+
+            <a href="products.html"
+               class="bg-lime text-forest px-6 py-3 rounded-full font-semibold hover:bg-white transition">
+                Shop Now <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="bg-forest text-white">
+
+        <div class="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24 grid md:grid-cols-2 items-center gap-12">
+
+            <div>
+
+                <p class="text-lime tracking-[5px] text-sm font-semibold mb-6">
+                    TROPICAL LIVING COLLECTION
+                </p>
+
+                <h1 class="font-display text-5xl md:text-7xl leading-tight font-bold">
+                    Bring Nature
+                    <span class="text-lime italic">Home.</span>
+                </h1>
+
+                <p class="text-gray-300 leading-8 mt-7 max-w-lg">
+                    Discover beautiful indoor plants, tropical collections
+                    and natural accessories that transform your space
+                    into a refreshing green paradise.
+                </p>
+
+                <div class="flex flex-wrap gap-4 mt-9">
+
+                    <a href="products.html"
+                       class="bg-lime text-forest px-8 py-4 rounded-full font-semibold hover:bg-white transition">
+                        Explore Collection
+                    </a>
+
+                    <a href="contact.html"
+                       class="border border-white px-8 py-4 rounded-full hover:bg-white hover:text-forest transition">
+                        Contact Us
+                    </a>
+
+                </div>
+
+                <div class="flex gap-10 mt-12">
+
+                    <div>
+                        <h3 class="text-3xl font-display text-lime">50+</h3>
+                        <p class="text-sm text-gray-300">Plant Varieties</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-display text-lime">100%</h3>
+                        <p class="text-sm text-gray-300">Natural Beauty</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-display text-lime">24/7</h3>
+                        <p class="text-sm text-gray-300">Green Inspiration</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="relative">
+
+                <img
+                    src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=1000"
+                    alt="Beautiful tropical indoor plants"
+                    class="w-full h-105 md:h-137.5 object-cover rounded-[40px]">
+
+                <div class="absolute bottom-6 left-6 bg-cream text-forest p-5 rounded-2xl">
+
+                    <p class="text-xs tracking-widest">DISCOVER NATURE</p>
+
+                    <h3 class="font-display text-2xl font-bold mt-1">
+                        Live Green.
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PLANT OF THE MONTH -->
+
+    <section class="max-w-7xl mx-auto px-6 md:px-12 py-24">
+
+        <div class="text-center mb-14">
+
+            <p class="text-leaf tracking-[4px] text-sm font-semibold">
+                SPECIAL HIGHLIGHT
+            </p>
+
+            <h2 class="font-display text-4xl md:text-5xl font-bold mt-4">
+                Plant of the Month
+            </h2>
+
+            <p class="text-gray-600 mt-4">
+                Meet this month's tropical favourite.
+            </p>
+
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <img
+                src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=1000"
+                alt="Monstera tropical plant"
+                class="w-full h-105 object-cover rounded-[35px]">
+
+            <div>
+
+                <span class="bg-green-100 text-green-800 px-4 py-2 rounded-full text-xs font-semibold">
+                    THIS MONTH'S FAVOURITE
+                </span>
+
+                <h2 class="font-display text-4xl md:text-5xl font-bold mt-7">
+                    Monstera Deliciosa
+                </h2>
+
+                <p class="text-gray-600 leading-8 mt-5">
+                    Bring tropical elegance into your home with the
+                    iconic Monstera. Its beautiful split leaves create
+                    a refreshing atmosphere and a statement of natural beauty.
+                </p>
+
+                <div class="grid grid-cols-2 gap-5 mt-8">
+
+                    <div>
+                        <i class="fa-solid fa-sun text-leaf"></i>
+                        <p class="font-semibold mt-2">Indirect Light</p>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-droplet text-leaf"></i>
+                        <p class="font-semibold mt-2">Moderate Water</p>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-seedling text-leaf"></i>
+                        <p class="font-semibold mt-2">Easy Care</p>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-leaf text-leaf"></i>
+                        <p class="font-semibold mt-2">Indoor Plant</p>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-wrap items-center gap-6 mt-9">
+
+                    <span class="text-3xl font-bold text-jungle">
+                        ₹899
+                    </span>
+
+                    <a href="products.html"
+                       class="bg-jungle text-white px-8 py-4 rounded-full hover:bg-leaf transition">
+                        View Plant <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GREEN COLLECTIONS -->
+
+    <section class="bg-white py-24">
+
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+
+            <div class="flex flex-wrap justify-between items-end gap-5 mb-12">
+
+                <div>
+                    <p class="text-leaf tracking-[4px] text-sm font-semibold">
+                        FIND YOUR GREEN
+                    </p>
+
+                    <h2 class="font-display text-4xl md:text-5xl font-bold mt-4">
+                        Explore Collections
+                    </h2>
+                </div>
+
+                <a href="products.html"
+                   class="text-jungle font-semibold hover:text-leaf">
+                    View All Collections →
+                </a>
+
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-7">
+
+                <!-- Indoor -->
+
+                <a href="products.html#indoor"
+                   class="category-card relative overflow-hidden rounded-3xl h-105 group">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800"
+                        alt="Indoor plant collection"
+                        class="absolute inset-0 w-full h-full object-cover">
+
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/55 transition"></div>
+
+                    <div class="absolute bottom-8 left-8 text-white">
+
+                        <p class="tracking-widest text-xs">COLLECTION 01</p>
+
+                        <h3 class="font-display text-3xl font-bold mt-2">
+                            Indoor Jungle
+                        </h3>
+
+                        <p class="mt-3">Bring greenery indoors.</p>
+
+                        <p class="mt-5 font-semibold">Explore →</p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Outdoor -->
+
+                <a href="products.html#outdoor"
+                   class="category-card relative overflow-hidden rounded-3xl h-105 group">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800"
+                        alt="Outdoor plant collection"
+                        class="absolute inset-0 w-full h-full object-cover">
+
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/55 transition"></div>
+
+                    <div class="absolute bottom-8 left-8 text-white">
+
+                        <p class="tracking-widest text-xs">COLLECTION 02</p>
+
+                        <h3 class="font-display text-3xl font-bold mt-2">
+                            Outdoor Paradise
+                        </h3>
+
+                        <p class="mt-3">Create your garden escape.</p>
+
+                        <p class="mt-5 font-semibold">Explore →</p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Succulents -->
+
+                <a href="products.html#succulents"
+                   class="category-card relative overflow-hidden rounded-3xl h-105 group">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=800"
+                        alt="Succulent plant collection"
+                        class="absolute inset-0 w-full h-full object-cover">
+
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/55 transition"></div>
+
+                    <div class="absolute bottom-8 left-8 text-white">
+
+                        <p class="tracking-widest text-xs">COLLECTION 03</p>
+
+                        <h3 class="font-display text-3xl font-bold mt-2">
+                            Desert Beauty
+                        </h3>
+
+                        <p class="mt-3">Small plants, big beauty.</p>
+
+                        <p class="mt-5 font-semibold">Explore →</p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BESTSELLERS -->
+
+    <section class="max-w-7xl mx-auto px-6 md:px-12 py-24">
+
+        <div class="text-center mb-14">
+
+            <p class="text-leaf tracking-[4px] text-sm font-semibold">
+                CUSTOMER FAVOURITES
+            </p>
+
+            <h2 class="font-display text-4xl md:text-5xl font-bold mt-4">
+                Our Bestsellers
+            </h2>
+
+            <p class="text-gray-600 mt-4">
+                The plants everyone loves.
+            </p>
+
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Product 1 -->
+
+            <div class="plant-card bg-white p-4 rounded-2xl overflow-hidden">
+
+                <div class="overflow-hidden rounded-xl relative">
+
+                    <img src="images\parker-sturdivant--Lh6tVzDdMg-unsplash.jpg"
+                         alt="Snake plant"
+                         class="w-full h-64 object-cover">
+
+                    <span class="absolute top-3 left-3 bg-lime text-forest text-xs px-3 py-2 rounded-full">
+                        BESTSELLER
+                    </span>
+
+                </div>
+
+                <h3 class="font-semibold text-lg mt-5">Snake Plant</h3>
+
+                <p class="text-gray-500 text-sm mt-1">Sansevieria</p>
+
+                <p class="text-jungle font-bold text-xl mt-3">₹499</p>
+
+                <a href="products.html"
+                   class="block text-center bg-jungle text-white py-3 rounded-xl mt-4 hover:bg-leaf transition">
+                    View Product
+                </a>
+
+            </div>
+
+
+            <!-- Product 2 -->
+
+            <div class="plant-card bg-white p-4 rounded-2xl overflow-hidden">
+
+                <div class="overflow-hidden rounded-xl">
+
+                    <img src="images\tatyana-rubleva-29kXQw1ELJo-unsplash.jpg"
+                         alt="Peace lily"
+                         class="w-full h-64 object-cover">
+
+                </div>
+
+                <h3 class="font-semibold text-lg mt-5">Peace Lily</h3>
+
+                <p class="text-gray-500 text-sm mt-1">Spathiphyllum</p>
+
+                <p class="text-jungle font-bold text-xl mt-3">₹699</p>
+
+                <a href="products.html"
+                   class="block text-center bg-jungle text-white py-3 rounded-xl mt-4 hover:bg-leaf transition">
+                    View Product
+                </a>
+
+            </div>
+
+
+            <!-- Product 3 -->
+
+            <div class="plant-card bg-white p-4 rounded-2xl overflow-hidden">
+
+                <div class="overflow-hidden rounded-xl">
+
+                    <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=600"
+                         alt="Rubber plant"
+                         class="w-full h-64 object-cover">
+
+                </div>
+
+                <h3 class="font-semibold text-lg mt-5">Rubber Plant</h3>
+
+                <p class="text-gray-500 text-sm mt-1">Ficus Elastica</p>
+
+                <p class="text-jungle font-bold text-xl mt-3">₹799</p>
+
+                <a href="products.html"
+                   class="block text-center bg-jungle text-white py-3 rounded-xl mt-4 hover:bg-leaf transition">
+                    View Product
+                </a>
+
+            </div>
+
+
+            <!-- Product 4 -->
+
+            <div class="plant-card bg-white p-4 rounded-2xl overflow-hidden">
+
+                <div class="overflow-hidden rounded-xl">
+
+                    <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=600"
+                         alt="Monstera plant"
+                         class="w-full h-64 object-cover">
+
+                </div>
+
+                <h3 class="font-semibold text-lg mt-5">Monstera</h3>
+
+                <p class="text-gray-500 text-sm mt-1">Monstera Deliciosa</p>
+
+                <p class="text-jungle font-bold text-xl mt-3">₹899</p>
+
+                <a href="products.html"
+                   class="block text-center bg-jungle text-white py-3 rounded-xl mt-4 hover:bg-leaf transition">
+                    View Product
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="text-center mt-12">
+
+            <a href="products.html"
+               class="inline-block border-2 border-jungle text-jungle px-10 py-4 rounded-full font-semibold hover:bg-jungle hover:text-white transition">
+                Explore All Products
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- NATURE QUOTE -->
+
+    <section class="relative bg-forest text-white py-28 px-6 text-center">
+
+        <img
+            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1500"
+            alt="Lush tropical forest"
+            class="absolute inset-0 w-full h-full object-cover opacity-25">
+
+        <div class="relative max-w-4xl mx-auto">
+
+            <i class="fa-solid fa-leaf text-lime text-4xl mb-8"></i>
+
+            <h2 class="font-display text-4xl md:text-6xl font-bold leading-tight">
+                "The Earth Laughs
+                <span class="text-lime italic">in Flowers."</span>
+            </h2>
+
+            <p class="mt-7 text-gray-200 tracking-widest">
+                MAKE EVERY CORNER A LITTLE GREENER
+            </p>
+
+            <a href="products.html"
+               class="inline-block mt-9 bg-lime text-forest px-9 py-4 rounded-full font-semibold hover:bg-white transition">
+                Start Your Green Journey
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="bg-forest text-white pt-16 pb-8">
+
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12">
+
+                <div>
+
+                    <h2 class="font-display text-3xl font-bold tracking-widest">
+                        GREEN<span class="text-lime">DEN.</span>
+                    </h2>
+
+                    <p class="text-gray-300 leading-7 mt-5">
+                        Where Every Leaf Tells a Story.
+                        Bringing natural beauty into your everyday life.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3 class="font-semibold text-lime mb-5">Quick Links</h3>
+
+                    <ul class="space-y-4 text-gray-300">
+
+                        <li><a href="index.html" class="hover:text-lime">Home</a></li>
+                        <li><a href="products.html" class="hover:text-lime">Products</a></li>
+                        <li><a href="contact.html" class="hover:text-lime">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+                <div>
+
+                    <h3 class="font-semibold text-lime mb-5">Collections</h3>
+
+                    <ul class="space-y-4 text-gray-300">
+
+                        <li><a href="products.html#indoor" class="hover:text-lime">Indoor Plants</a></li>
+                        <li><a href="products.html#outdoor" class="hover:text-lime">Outdoor Plants</a></li>
+                        <li><a href="products.html#succulents" class="hover:text-lime">Succulents</a></li>
+
+                    </ul>
+
+                </div>
+
+                <div>
+
+                    <h3 class="font-semibold text-lime mb-5">Follow Us</h3>
+
+                    <div class="flex gap-5 text-2xl">
+
+                        <a href="https://instagram.com" aria-label="Instagram" class="hover:text-lime"><i class="fa-brands fa-instagram"></i></a>
+
+                        <a href="https://facebook.com" aria-label="Facebook" class="hover:text-lime"><i class="fa-brands fa-facebook"></i></a>
+
+                        <a href="https://pinterest.com" aria-label="Pinterest" class="hover:text-lime"><i class="fa-brands fa-pinterest"></i></a>
+
+                    </div>
+
+                    <p class="text-gray-300 mt-6">
+                        hello@greenden.com
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="border-t border-gray-600 mt-14 pt-7 text-center text-gray-400 text-sm">
+
+                © 2026 GREENDEN. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
